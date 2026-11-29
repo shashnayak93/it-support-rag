@@ -18,3 +18,4 @@ python-dotenv
 langchain-huggingface
 sentence-transformers
 beautifulsoup4
+ipython
